@@ -23,7 +23,7 @@ certbot-dns-nsone = "^2.7.4"
 certbot-dns-ovh = "^2.7.4"
 certbot-dns-rfc2136 = "^2.7.4"
 certbot-dns-sakuracloud = "^2.7.4"
-python-dotenv = "^1.0.1"
+python-dotenv = "^1.2.2"
 python-slugify = "^8.0.4"
 
 [tool.poetry.dev-dependencies]
